@@ -1,0 +1,12 @@
+# AI Module – Expected Capabilities
+
+1. Parse pull request code diffs.
+2. Send code to OpenAI Codex (initial phase).
+3. Receive structured JSON analysis:
+   {
+     "bug_detected": true,
+     "severity": "high",
+     "suggestion": "Check for null pointer in function handleUserData"
+   }
+4. Store each result in DB.
+5. Learn from feedback (later fine-tune CodeBERT).

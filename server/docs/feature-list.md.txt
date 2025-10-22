@@ -1,0 +1,10 @@
+# Feature List
+
+| Feature | Description | Priority |
+|----------|--------------|-----------|
+| GitHub Integration | Webhook on Pull Request events | ⭐⭐⭐⭐ |
+| AI Code Analysis | Codex-based code parsing | ⭐⭐⭐⭐⭐ |
+| Feedback System | Developer ratings on suggestions | ⭐⭐⭐⭐ |
+| Dashboard UI | Display analysis results & history | ⭐⭐⭐ |
+| Auth & Security | GitHub OAuth login | ⭐⭐⭐⭐⭐ |
+| AI Retraining | Periodic fine-tuning using feedback | ⭐⭐⭐ |

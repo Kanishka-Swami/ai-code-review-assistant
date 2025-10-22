@@ -1,0 +1,29 @@
+# AI-Powered Code Review Assistant – Requirements
+
+## Functional Requirements
+1. Automatically analyze code from GitHub Pull Requests.
+2. Identify:
+   - Syntax bugs
+   - Logical issues
+   - Security vulnerabilities
+   - Code style violations
+3. Provide actionable AI-generated suggestions.
+4. Allow developers to upvote/downvote suggestions.
+5. Store results and feedback in PostgreSQL.
+6. Continuously improve through feedback-based retraining.
+
+## Non-Functional Requirements
+- Secure authentication via GitHub OAuth.
+- Scalable backend via Docker + AWS.
+- Response time under 3 seconds per PR file.
+- High availability and modular architecture.
+
+## Users
+- Software developers using GitHub.
+- DevOps/QA teams.
+- Technical leads seeking quality enforcement.
+
+## Success Metrics
+- Reduced manual review effort by 50%.
+- ≥ 85 % AI suggestion accuracy.
+- Scalable for 100+ concurrent users.

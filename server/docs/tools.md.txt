@@ -1,0 +1,11 @@
+# Tools & Resources
+
+| Category | Tool | Purpose |
+|-----------|------|----------|
+| Documentation | Notion, Markdown | Requirements, research |
+| Backend | Node.js, Express | API + Webhook handling |
+| Frontend | React.js | Dashboard, feedback |
+| Database | PostgreSQL | Store results, users, feedback |
+| AI | OpenAI Codex, CodeBERT | Code analysis & learning |
+| Testing | Postman, Jest | API validation |
+| Deployment | Docker, AWS EC2/RDS/S3 | Cloud setup |
